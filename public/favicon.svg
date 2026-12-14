@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#FAF6F0" />
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#E8DCCB" stroke-width="2" />
+  <path d="M13 20L19 44L26 27L33 44L39 20" stroke="#2B1D16" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 44V20L47 32L54 20V44" stroke="url(#wmGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="wmGrad" x1="12" y1="12" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8532B" />
+      <stop offset="1" stop-color="#D4A24C" />
+    </linearGradient>
+  </defs>
+</svg>
